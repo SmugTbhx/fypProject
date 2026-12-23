@@ -1,0 +1,16 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Model weights, ONNX/YAML binaries, and datasets
+*.pth
+*.onnx
+*.yaml
+HeadPoseImageDatabase/
+debug_transforms/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
